@@ -57,9 +57,10 @@ Nos primeiros 5 segundos após ligar, a ventoinha e os alarmes de temperatura fi
 
 Este é um protótipo acadêmico de bancada e não foi validado para o armazenamento real de vacinas.
 
-## Autor
+## Autores
 
-- **Henrique Portal Lessa**
+- **Henrique Portal Lessa** – RA: 22402204
+- **Daniel Costa Góis** – RA: 22607669
 
 ---
 
